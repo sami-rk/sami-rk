@@ -4,7 +4,7 @@ Computer Engineering undergraduate at the **University of Tehran**, with hands-o
 
 - 🎓 B.Sc. Computer Engineering, University of Tehran (2024 – present)
 - 🧠 Interested in machine learning, data engineering, and systems programming
-- 📄 [Resume](https://drive.google.com/file/d/1UKxqeid5ndRdG2rs16m8wBOkDv4Y9IaH/view?usp=drive_link)
+- 📄 [Resume](https://drive.google.com/file/d/1UKxqeid5ndRdG2rs16m8wBOkDv4Y9IaH/view?usp=sharing)
 - 📫 Reach me at **sami7.rk@gmail.com**
 
 ### Connect with me
