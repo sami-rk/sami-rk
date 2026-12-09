@@ -58,7 +58,13 @@ Computer Engineering undergraduate at the **University of Tehran** and full-time
 
 ### 📊 GitHub Stats
  
-<p align="center">
-  <img src="https://github-readme-stats-seven-orpin-90.vercel.app/api?username=sami-rk&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" alt="Saman's GitHub stats" height="140" style="margin-right: 10px;"/>
-  <img src="https://github-readme-stats-seven-orpin-90.vercel.app/api/top-langs/?username=sami-rk&layout=compact&hide_border=true&cache_seconds=86400" alt="Top Langs" height="150"/>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://github-readme-stats-seven-orpin-90.vercel.app/api?username=sami-rk&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" alt="Saman's GitHub stats" height="150"/>
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://github-readme-stats-seven-orpin-90.vercel.app/api/top-langs/?username=sami-rk&layout=compact&hide_border=true&cache_seconds=86400" alt="Top Langs" height="150"/>
+    </td>
+  </tr>
+</table>
