@@ -1,7 +1,8 @@
 # Hi, I'm Saman 👋
 
-Computer Engineering undergraduate at the **University of Tehran**, with hands-on experience in machine learning, real-time data pipelines, and systems programming. I'm a multi-term Teaching Assistant, currently looking for internship and junior engineering roles.
+Computer Engineering undergraduate at the **University of Tehran** and full-time **AI Engineer at Roshan**, building LLM agent systems, retrieval pipelines, and payment backends for an AI algorithmic trading platform ([SharkDev](https://sharkdev.ai/)). I'm also a Teaching Assistant for four courses, currently looking for AI/ML engineer and backend engineering roles.
 
+- 💼 AI Engineer (full-time) at Roshan, working on [SharkDev](https://sharkdev.ai/) (Sep 2026 – present)
 - 🎓 B.Sc. Computer Engineering, University of Tehran (2024 – present)
 - 🧠 Interested in machine learning, data engineering, and systems programming
 - 📄 [Resume](https://drive.google.com/file/d/1bDanqWldrJ9OVNnQcJG-iJ1QERUMmYzS/view?usp=sharing)
@@ -30,9 +31,18 @@ Computer Engineering undergraduate at the **University of Tehran**, with hands-o
 [![Scikit-Learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat-square)](https://matplotlib.org/)
  
+**NLP & LLM**
+[![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)](https://www.langchain.com/langgraph)
+
+**Web & Backend**
+[![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)](https://docs.pydantic.dev/)
+[![SQLAlchemy](https://img.shields.io/badge/-SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)](https://www.sqlalchemy.org/)
+
 **Databases**
 [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)](https://www.elastic.co/elasticsearch)
  
 **DevOps & Tools**
 [![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
@@ -41,6 +51,8 @@ Computer Engineering undergraduate at the **University of Tehran**, with hands-o
 [![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
 [![Kafka](https://img.shields.io/badge/-Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
 [![GitHub Actions](https://img.shields.io/badge/-GitHub%20CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![GitLab CI](https://img.shields.io/badge/-GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://docs.gitlab.com/ee/ci/)
+[![pytest](https://img.shields.io/badge/-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)](https://pytest.org/)
 
 ---
 
@@ -50,4 +62,3 @@ Computer Engineering undergraduate at the **University of Tehran**, with hands-o
   <img src="https://github-readme-stats-seven-orpin-90.vercel.app/api?username=sami-rk&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" alt="Saman's GitHub stats" height="140" style="margin-right: 10px;"/>
   <img src="https://github-readme-stats-seven-orpin-90.vercel.app/api/top-langs/?username=sami-rk&layout=compact&hide_border=true&cache_seconds=86400" alt="Top Langs" height="150"/>
 </p>
- 
